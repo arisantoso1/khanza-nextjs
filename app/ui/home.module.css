@@ -1,0 +1,17 @@
+.shape {
+    height: 0;
+    width: 0;
+    border-bottom: 30px solid black;
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+  }
+
+.shape1 {
+    display: flex; /* flex */ 
+    height: 6rem; /* h-20 (20 x 0.25rem = 5rem) */ 
+    flex-shrink: 0; /* shrink-0 */ 
+    align-items: flex-end; /* items-end */ 
+    border-radius: 0.5rem; /* rounded-lg (0.5rem) */ 
+    background-color: #3b82f6; /* bg-blue-500 */ 
+    padding: 1rem; /* p-4 (4 x 0.25rem = 1rem) */
+}
